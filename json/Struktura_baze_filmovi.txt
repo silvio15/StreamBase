@@ -1,0 +1,18 @@
+movie-serie: 
+    
+      id, title, overview, media_type, backdrop_path, poster_path, original_language,
+      release_date, vote_average, vote_count, runtime, genres,
+
+
+
+movie-genre:
+    id, name, hr-name,
+
+media-type:
+	id, name
+
+tv-genre:
+    id, name
+
+user:
+    firstname, lastname, username, email, password, role

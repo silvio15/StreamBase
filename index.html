@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="hr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="author" content="Silvio Javorek" />
+    <title>Početna</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <link rel="icon" href="images/Streambase_logo.png" type="image/x-icon" />
+    <link rel="stylesheet" href="style/style.css" />
+  </head>
+  <body>
+    <div class="page-layout">
+      <!--HEADER - ZAGLAVLJE-->
+      <header class="site-header">
+        <!-- LOGO -->
+        <a href="index.html"
+          ><img
+            class="logo"
+            href="movies.html"
+            src="images/Streambase_logo.png"
+        /></a>
+        <!-- SEARCH BAR - TRAŽILICA-->
+        <input type="text" class="nav-search-box" placeholder="pretraži ..." />
+        <!-- NAVIGACIJA-->
+        <nav class="main-nav">
+          <a href="index.html" class="active">Početna</a>
+          <a href="movies.html">Filmovi</a>
+          <a href="series.html">serije</a>
+          <a href="watchlist.html">Moja watchlista</a>
+          <a href="profile.html">Moj Profil<i class="fa fa-user-circle"></i></a>
+        </nav>
+      </header>
+      <!-- GLAVNI SADRŽAJ -->
+      <main class="main-content">
+        <div class="main-header">
+          <!-- FILTERI -->
+          <div class="filters">
+            <a class="filter-label">Filteri:</a>
+            <!-- DROPDOWN IZBORNIK GODINA-->
+            <div class="dropdown dropdown-year">
+              <a class="filter-btn"
+                ><span class="filter-arrow-icon"
+                  ><i class="fa-solid fa-chevron-down"></i></span
+                >Godina</a
+              >
+              <div class="dropdown-year-content dropdown-content">
+                <a href="#">2025</a>
+                <a href="#">2024</a>
+                <a href="#">2023</a>
+                <a href="#">2022</a>
+                <a href="#">2021</a>
+                <a href="#">2020</a>
+              </div>
+            </div>
+            <!-- DROPDOWN IZBORNIK VRSTE MEDIJA-->
+            <div class="dropdown dropdown-type">
+              <a class="filter-btn"
+                ><span class="filter-arrow-icon"
+                  ><i class="fa-solid fa-chevron-down"></i></span
+                >Vrsta</a
+              >
+              <div class="dropdown-type-content dropdown-content">
+                <a href="#">Filmovi</a>
+                <a href="#">Serije</a>
+              </div>
+            </div>
+            <!-- DROPDOWN IZBORNIK ŽANROVA -->
+            <div class="dropdown dropdown-genres">
+              <a class="filter-btn"
+                ><span class="filter-arrow-icon"
+                  ><i class="fa-solid fa-chevron-down"></i></span
+                >Žanr</a
+              >
+              <div class="dropdown-genres-content dropdown-content"></div>
+            </div>
+          </div>
+          <!-- POVEZNICE NA ODREĐENU SEKCIJU UNUTAR STRANICE-->
+          <div class="tags">
+            <a href="#newest" class="tag-btn active">Najnovije</a>
+            <a href="#featured" class="tag-btn">Predloženo</a>
+            <!-- <a href="#movies" class="tag-btn">Filmovi</a>
+                    <a href="#series" class="tag-btn">Serije</a> -->
+          </div>
+        </div>
+        <!-- NAJNOVIJI FILMOVI I SERIJE -->
+        <article id="newest">
+          <h1>Najnovije</h1>
+          <section id="latest-tv-movies-card-grid" class="card-grid"></section>
+        </article>
+
+        <!-- POPULARNI FILMOVI I SERIJE -->
+        <article id="featured">
+          <h1>Popularno</h1>
+          <section id="all-trending-card-grid" class="card-grid"></section>
+        </article>
+        <!-- POPULARNI FILMOVI -->
+        <article id="movies">
+          <h1><a href="movies.html">Filmovi</a></h1>
+          <section id="popular-movies-card-grid" class="card-grid"></section>
+        </article>
+        <!-- POPULARNE SERIJE -->
+        <article id="series">
+          <h1><a href="series.html">Serije</a></h1>
+          <section id="popular-tv-series-card-grid" class="card-grid"></section>
+        </article>
+        <!-- POVRATAK NA POČETAK STRANICE-->
+        <a class="tag-btn" href="#"
+          ><span class="tag-arrow-icon"
+            ><i class="fa-solid fa-arrow-up"></i></span
+          >Vrati na početak</a
+        >
+      </main>
+      <!-- FOOTER -->
+      <footer class="site-footer">
+        &copy; 2025 StreamBase. Sva prava pridržana.
+      </footer>
+    </div>
+    <!-- UKLJUČIVANJE (IMPORT) VANJSKIH DATOTEKA, PLUGIN-OVA I SKRIPTI-->
+    <script src="js/firebase_config.js"></script>
+    <script src="js/app.js"></script>
+  </body>
+</html>

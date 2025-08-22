@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="hr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="author" content="Silvio Javorek" />
+    <title>Filmovi</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <link rel="icon" href="images/Streambase_logo.png" type="image/x-icon" />
+    <link rel="stylesheet" href="style/style.css" />
+  </head>
+  <body>
+    <div class="page-layout">
+      <header class="site-header">
+        <a href="index.html"
+          ><img
+            class="logo"
+            href="movies.html"
+            src="images/Streambase_logo.png"
+        /></a>
+        <input type="text" class="nav-search-box" placeholder="pretraži ..." />
+        <nav class="main-nav">
+          <a href="index.html">Početna</a>
+          <a href="movies.html" class="active">Filmovi</a>
+          <a href="series.html">serije</a>
+          <a href="watchlist.html">Moja watchlista</a>
+          <a href="profile.html">Moj Profil<i class="fa fa-user-circle"></i></a>
+        </nav>
+      </header>
+      <main class="main-content">
+        <div class="filters">
+          <a class="filter-label">Filteri:</a>
+          <a class="filter-btn active"
+            ><span class="filter-arrow-icon"
+              ><i class="fa-solid fa-chevron-down"></i></span
+            >Godina</a
+          >
+          <a class="filter-btn"
+            ><span class="filter-arrow-icon"
+              ><i class="fa-solid fa-chevron-down"></i></span
+            >Žanr</a
+          >
+          <a class="filter-btn"
+            ><span class="filter-arrow-icon"
+              ><i class="fa-solid fa-chevron-down"></i></span
+            >Vrsta</a
+          >
+        </div>
+
+        <article id="all-movies">
+          <h1><a href="movies.html">Filmovi</a></h1>
+          <section id="all-movies-card-grid" class="card-grid">
+            <!-- <article> kartice sa filmovima </article>-->
+          </section>
+          <div id="movies-pagination" class="pagination"></div>
+          <p style="text-align: center" id="movies-total-pages-info"></p>
+        </article>
+        <a class="tag-btn" href="#"
+          ><span class="tag-arrow-icon"
+            ><i class="fa-solid fa-arrow-up"></i></span
+          >Vrati na početak</a
+        >
+      </main>
+      <footer class="site-footer">
+        &copy; 2025 StreamBase. Sva prava pridržana.
+      </footer>
+    </div>
+
+    <!-- UKLJUČIVANJE (IMPORT) VANJSKIH DATOTEKA, PLUGIN-OVA I SKRIPTI-->
+    <script src="js/firebase_config.js"></script>
+    <script src="js/app.js"></script>
+  </body>
+</html>

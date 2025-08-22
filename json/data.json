@@ -1,0 +1,138 @@
+{
+  "movie-serie": [
+    {
+      "id": 1233413,
+      "title": "Sinners",
+      "overview": "Trying to leave their troubled lives behind, twin brothers return to their hometown to start again, only to discover that an even greater evil is waiting to welcome them back.",
+      "media_type": "movie",
+      "backdrop_path": "/nAxGnGHOsfzufThz20zgmRwKur3.jpg",
+      "poster_path": "/yqsCU5XOP2mkbFamzAqbqntmfav.jpg",
+      "original_language": "en",
+      "release_date": "2025-04-16",
+      "vote_average": 7.515,
+      "vote_count": 1078,
+      "runtime": 138,
+      "genres": [
+        {
+          "id": 27,
+          "name": "Horror"
+        },
+        {
+          "id": 28,
+          "name": "Action"
+        },
+        {
+          "id": 53,
+          "name": "Thriller"
+        }
+      ]
+    }
+  ],
+  "movie-genre": [
+    { "id": 28, "name": "Action", "hr-name": "Akcija" },
+    { "id": 12, "name": "Adventure", "hr-name": "Avantura" },
+    { "id": 16, "name": "Animation", "hr-name": "Animirani" },
+    { "id": 35, "name": "Comedy", "hr-name": "Komedija" },
+    { "id": 80, "name": "Crime", "hr-name": "Krimi" },
+    { "id": 99, "name": "Documentary", "hr-name": "Dokumentarni" },
+    { "id": 18, "name": "Drama", "hr-name": "Drama" },
+    { "id": 10751, "name": "Family", "hr-name": "Obiteljski" },
+    { "id": 14, "name": "Fantasy", "hr-name": "Fantazija" },
+    { "id": 36, "name": "History", "hr-name": "Povijesni" },
+    { "id": 27, "name": "Horror", "hr-name": "Horror" },
+    { "id": 10402, "name": "Music", "hr-name": "Music" },
+    { "id": 9648, "name": "Mystery", "hr-name": "Misterija" },
+    { "id": 10749, "name": "Romance", "hr-name": "Romantični" },
+    {
+      "id": 878,
+      "name": "Science Fiction",
+      "hr-name": "Znantsvena Fantastika"
+    },
+    { "id": 10770, "name": "TV Movie", "hr-name": "TV Movie" },
+    { "id": 53, "name": "Thriller", "hr-name": "Triler" },
+    { "id": 10752, "name": "War", "hr-name": "Ratni" },
+    { "id": 37, "name": "Western", "hr-name": "Vestern" }
+  ],
+
+  "tv-genre": [
+    {
+      "id": 10759,
+      "name": "Action & Adventure"
+    },
+    {
+      "id": 16,
+      "name": "Animation"
+    },
+    {
+      "id": 35,
+      "name": "Comedy"
+    },
+    {
+      "id": 80,
+      "name": "Crime"
+    },
+    {
+      "id": 99,
+      "name": "Documentary"
+    },
+    {
+      "id": 18,
+      "name": "Drama"
+    },
+    {
+      "id": 10751,
+      "name": "Family"
+    },
+    {
+      "id": 10762,
+      "name": "Kids"
+    },
+    {
+      "id": 9648,
+      "name": "Mystery"
+    },
+    {
+      "id": 10763,
+      "name": "News"
+    },
+    {
+      "id": 10764,
+      "name": "Reality"
+    },
+    {
+      "id": 10765,
+      "name": "Sci-Fi & Fantasy"
+    },
+    {
+      "id": 10766,
+      "name": "Soap"
+    },
+    {
+      "id": 10767,
+      "name": "Talk"
+    },
+    {
+      "id": 10768,
+      "name": "War & Politics"
+    },
+    {
+      "id": 37,
+      "name": "Western"
+    }
+  ],
+
+  "user": [
+    {
+      "email": "gricko@gmail.com",
+      "password": "gricko",
+      "role": "admin",
+      "user": "Gricko"
+    },
+    {
+      "email": "novi@gmail.com",
+      "password": "novi",
+      "role": "user",
+      "user": "Novi"
+    }
+  ]
+}
